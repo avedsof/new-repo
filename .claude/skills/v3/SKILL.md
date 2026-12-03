@@ -66,12 +66,17 @@ V3:
 ### 1. Required start word
 If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the first line.
 
-### 2. Opener (two lines at most)
+### 2. Opener (greeting plus one hand-off paragraph)
 - Greeting with the client's name when the post gives one, otherwise the company:
-  "Hi Mark ✋" / "Hi [Company] team! ✋"
-- One warm, specific line tied to their brief or site: "i can definitely help make your
-  store feel like walking into your showroom"
-- No hand-off line and no compliment about the brief.
+  "Maggie, hi!" / "Hi [Company] team!"
+- Then one hand-off paragraph that invites them to look at the cases and answers, names
+  the niche of the cases and asks for the next step:
+  "Please take a look at my past projects and replies to your questions :) Let me show
+  you my relevant cases for wellness and healthcare brands and if you like what you see
+  I'd really hope to get to see your site and discuss the changes you want to see."
+- Swap the niche ("wellness and healthcare brands") and the next step ("see your site",
+  "see your Figma file", "hear more about your store") to fit the post. Keep the rest.
+- No compliment about the brief.
 
 ### 3. Portfolio, 2 cases (3 only when the post asks for more)
 - Closest match first.
@@ -91,13 +96,18 @@ If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the
 
 ### 5. Approach, one sentence
 Match the first step to the project type and say it in one sentence:
-- **Design-led:** "I'd start with 2–3 homepage concepts so we can pick a direction together."
+- **Design-led:** "I'd start with 2 or 3 homepage concepts so we can pick a direction together."
 - **Development-led:** "I'd start by reviewing your current setup and the API docs."
 - **Redesign:** "I'd start with a short audit of what works and what to keep."
 - **Migration:** "I'd start on a staging copy and switch over once I've tested everything."
 
-Add one proof link on its own line when it shows that step, using the same project the
-approach mentions. Skip it when the cases above already show it.
+Add one proof link on its own line when it shows that step. Skip it when the cases above
+already show it.
+
+Introduce the proof with one line of context on who the client is, so the link means
+something: "Here's how that looked with Ana San Sebastián who runs a real estate
+business on regenerative estates in wild nature. We explored three homepage directions
+together before approving one:"
 
 Process proof library:
 - Whiskey Library, alternative homepage concepts (premium e-commerce):
@@ -112,8 +122,12 @@ Process proof library:
 If no proof example fits, leave it out. Don't invent one in v3.
 
 ### 6. Price (only when the client asks)
-- One line with 💰 and at most one variable: "💰 ~$1,400–2,000 depending on whether we
-  build off a Shopify template or a custom theme."
+- Write the range with "to" and no commas or dashes in the numbers: "~$800 to $1100".
+  Never "$1,100", never "$800–1,100".
+- Follow it with what it depends on, naming one or two real variables, and end with an
+  invitation to find out together:
+  "💰 ~$800 to $1100 but it depends on quite a few things like the page builder that's
+  already in use and how flexible the existing setup is. So let's find out :)"
 - Use Denis's number when he gives one. Flag a range you proposed yourself in the notes.
 - A timeline, when asked, is one line too: "About 3 weeks once I have the content."
 
@@ -153,7 +167,8 @@ One line for the call, then the close:
 
 ## Banned
 
-- Em dashes. Colons used as structure inside sentences.
+- Em dashes and en dashes anywhere, including number ranges. Commas in prices.
+- Colons used as structure inside sentences.
 - A comma before "and" or "or".
 - "rather than…", "not just X, but Y", contrast tails like ", not a copy of production".
 - "For your project…" style add-ons the question didn't ask for.
