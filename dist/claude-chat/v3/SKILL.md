@@ -80,10 +80,20 @@ If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the
 
 ### 3. Portfolio, 2 cases (3 only when the post asks for more)
 - Closest match first.
-- One sentence per case: `⚡️ [Project]. [Who the business is and what I did.]`
+- The cases are the one place where v3 takes its time. Describe each one the v2 way, in
+  two or three sentences:
+  `⚡️ [Project]. [Who the business is, what we worked out together, what I did and what it achieved.]`
   then the links on their own lines.
+- Frame each case as working with the stakeholder to understand the business goal and
+  building a system that helps reach it. Name one concrete decision and why you made it:
+  "I put "Book a Treatment" in the header, the hero, mid-page and the footer because
+  clients usually decide while they're reading about a treatment."
+- Only claim results that are in the portfolio or case study. Never invent a metric.
 - No bridge sentence and no per-case relevance notes.
-- For redesigns, `Before:` and `After:` labels. Otherwise `Live:`, `Figma:` or `GitHub:`.
+- For redesigns, show before and after with labelled links:
+  `Existing website (before redesign):` [URL]
+  `New Figma redesign concepts:` [URL]
+  Otherwise `Live:`, `Figma:` or `GitHub:`.
 - Full plain URLs only. No Markdown links.
 
 ### 4. Screening questions
@@ -139,14 +149,15 @@ One line for the call, then the close:
 
 ## Length
 
-- Most letters: 80–150 words.
-- Many mandatory screening questions: up to 220 words.
+- Most letters: 150–250 words, most of them in the cases.
+- Many mandatory screening questions: up to 300 words.
 - If a draft runs over, cut answers first, then the second case, never the price line
   the client asked for.
 
 ## Cut pass (run on every draft)
 
 1. For each sentence ask: would the client miss it if it were gone? If not, delete it.
+   The case descriptions are the exception: keep them at two or three sentences.
 2. Delete any "For your project…", "In your case…" or "To be clear…" sentence the
    question didn't ask for.
 3. Delete explanations of tools, safeguards, process or policies nobody asked about.
@@ -190,7 +201,8 @@ Read past work from Notion:
 
 Filter on Engagement, Redesign, Deliverables, Pages designed, Stack, Features,
 Industry, Proof level, Story and Case study. Ignore "Tags (old)" and "design (old)".
-Use Story as the starting point and cut it down to one sentence.
+Use Story as the starting point for the case text. If Story is empty, write one from the
+case study or page and offer to save it back.
 
 ## Selection pass (silent)
 
