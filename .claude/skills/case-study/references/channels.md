@@ -12,6 +12,20 @@
 | attachments | 1–25 images, ≤4000 px, ≤10 MB | Homepage first (it becomes the cover), then key screens. Export at `maxDimension` 4000; tall pages are clamped to 4000 px on the long edge. |
 | project_url | | Live site, if approved. |
 
+**Text slides (always).** The API takes only images and PDFs, so Upwork's own text blocks
+are out of reach. Make four text slides from the master case and alternate them with the
+screenshots: cover screenshot → Challenge → screenshot → What I built → screenshot →
+Compliance or the key integrations → screenshot → Results.
+
+- Copy `assets/upwork-slides.html`, replace the copy and restyle the gradient and accent
+  colour to the client's brand. Keep each slide to a heading plus 3 bullets or 4 cards.
+- Render with `node scripts/render_slides.js <folder>` (1600×1000 at 1.5x) and convert to
+  JPG. Look at every slide for wrapping or overlap before you send it.
+- Slide copy follows the same CLAUDE.md rules as everything else.
+- `update` with `add_attachment_file_uids` only appends. To interleave the slides with
+  images already on Upwork, re-upload everything in order and remove the old
+  attachment ids in the same update (with the user's yes).
+
 **Account.** `list_accounts` can return a freelancer profile and an agency. Ask which one
 the case goes on. `manage_portfolio` covers the freelancer profile. Agency portfolio
 projects go through `update_agency`.

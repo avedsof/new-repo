@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,sans-serif;background:#000}
+.s{width:1600px;height:1000px;padding:110px 130px;color:#fff;position:relative;overflow:hidden;
+background:radial-gradient(ellipse 55% 90% at 50% 45%,#3d6be0 0%,#1a3a9e 38%,#0a1250 70%,#04061f 100%)}
+.s:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,31,.0),rgba(4,6,31,.35))}
+.s>*{position:relative;z-index:1}
+.eb{font-size:22px;letter-spacing:.32em;text-transform:uppercase;color:#a9bdf5;font-weight:600;display:flex;align-items:center;gap:18px}
+.eb:before{content:"";width:48px;height:2px;background:#a9bdf5}
+h1{font-size:68px;line-height:1.1;font-weight:600;margin-top:36px;max-width:1250px;letter-spacing:-.01em}
+.list{margin-top:64px;display:flex;flex-direction:column;gap:30px;max-width:1200px}
+.list p{font-size:33px;line-height:1.4;font-weight:300;padding-left:44px;position:relative;color:#e6ecff}
+.list p:before{content:"";position:absolute;left:0;top:18px;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#fff,#8ea2c8)}
+.grid{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:28px;padding:38px 42px;backdrop-filter:blur(6px)}
+.card h3{font-size:31px;font-weight:600;margin-bottom:14px}
+.card p{font-size:26px;line-height:1.45;font-weight:300;color:#dde4fb}
+.nums{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.num{border-radius:28px;padding:44px 40px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.25)}
+.num b{display:block;white-space:nowrap;font-size:92px;font-weight:700;line-height:1;background:linear-gradient(180deg,#fff,#9fb0d6);-webkit-background-clip:text;color:transparent}
+.num span{display:block;margin-top:18px;font-size:28px;font-weight:300;color:#dde4fb}
+.foot{position:absolute;left:130px;right:130px;bottom:70px;display:flex;justify-content:space-between;font-size:20px;letter-spacing:.2em;text-transform:uppercase;color:#8fa3dd}
+.close{margin-top:44px;font-size:30px;font-weight:300;line-height:1.4;color:#e6ecff;max-width:1250px}
+</style></head><body>
+
+<section class="s" id="s1">
+<div class="eb">The challenge</div>
+<h1>Card processors turn down most new peptide shops.</h1>
+<div class="list">
+<p>The founder came to me after a previous build with no payments, shipping or lab reports.</p>
+<p>High-risk processors asked a new shop for $50K in reserves or months of sales history.</p>
+<p>I had to launch a store that a payment processor and a careful researcher would both trust.</p>
+</div>
+<div class="foot"><span>Peptara Sciences</span><span>Research peptides · Texas</span></div>
+</section>
+
+<section class="s" id="s2">
+<div class="eb">What I built</div>
+<h1>One product per peptide. A lab report for every vial size.</h1>
+<div class="grid">
+<div class="card"><h3>Vial-size buttons</h3><p>I gave every size its own SKU, price and live stock count.</p></div>
+<div class="card"><h3>COA library</h3><p>I link each lab report to a vial size and swap it when the buyer switches size.</p></div>
+<div class="card"><h3>Batch history</h3><p>I publish the next batch's report when the current batch sells out.</p></div>
+<div class="card"><h3>Auto-hide</h3><p>I hide any product without a report and flag it in red in the admin.</p></div>
+</div>
+<div class="foot"><span>Peptara Sciences</span><span>WooCommerce · Kadence · Custom code</span></div>
+</section>
+
+<section class="s" id="s3">
+<div class="eb">Compliance and checkout</div>
+<h1>I built the store to pass a card-network review.</h1>
+<div class="grid">
+<div class="card"><h3>21+ gate</h3><p>Visitors confirm their age and register before they buy.</p></div>
+<div class="card"><h3>Audit fixes</h3><p>I renamed the catalog to internal codes and updated every slug.</p></div>
+<div class="card"><h3>Stripe and FedEx</h3><p>I connected Stripe checkout and FedEx live rates through PluginHive.</p></div>
+<div class="card"><h3>Discounts and programs</h3><p>I added bulk tiers, a VerifyPass military discount and a private affiliate program.</p></div>
+</div>
+<div class="foot"><span>Peptara Sciences</span><span>Stripe · FedEx · VerifyPass · SliceWP</span></div>
+</section>
+
+<section class="s" id="s4">
+<div class="eb">Results</div>
+<h1>A live store with card payments and lab reports on day one.</h1>
+<div class="nums">
+<div class="num"><b>4 weeks</b><span>from rebuild to launch</span></div>
+<div class="num"><b>5 days</b><span>to the first order</span></div>
+<div class="num"><b>15</b><span>COAs live at launch</span></div>
+</div>
+<p class="close">The founder runs lab reports, stock and discounts from the WordPress admin.</p>
+<div class="foot"><span>Peptara Sciences</span><span>peptarasciences.com</span></div>
+</section>
+</body></html>
