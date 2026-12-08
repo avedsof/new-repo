@@ -97,12 +97,16 @@ If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the
 - Full plain URLs only. No Markdown links.
 
 ### 4. Screening questions
-- Answer each one in a single short line where you can. Yes/no questions get "Yes" or
-  "No" plus at most one short detail.
+- **One line per answer, always.** Even when the question asks for detail or "a
+  thoughtful technical explanation", give the one line that carries the core of it.
+  The call is where the rest goes.
+- Yes/no questions get "Yes" or "No" plus at most one short detail.
+- Write every answer with "I" as the subject: "I'd set a release date per tier on each
+  item and check it in Supabase RLS on every request", not "Every item gets a release
+  date" or "The policy returns a row only when…".
 - Point to a link already in the letter instead of repeating a case.
-- If the client asks for numbered answers, number them.
-- Expand only when the question itself asks for detail ("Describe your process for…").
-  Even then, keep it to two or three sentences.
+- Number the answers when the post lists several questions. Start each with a short
+  label of the question ("Delayed access:", "Private media:").
 
 ### 5. Approach, one sentence
 Match the first step to the project type and say it in one sentence:
@@ -157,6 +161,7 @@ One line for the call, then the close:
 ## Cut pass (run on every draft)
 
 1. For each sentence ask: would the client miss it if it were gone? If not, delete it.
+   Then check that every screening answer fits on one line.
    The case descriptions are the exception: keep them at two or three sentences.
 2. Delete any "For your project…", "In your case…" or "To be clear…" sentence the
    question didn't ask for.
