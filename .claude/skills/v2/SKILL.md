@@ -16,8 +16,11 @@ Needs the Notion connector to read the Portfolio and Case studies databases.
 1. **Briefing for Denis** (not part of the letter): who the client is, what they
    essentially want, what the project is about, what to pay special attention to and
    which card to play.
-2. **The letter.**
-3. **Notes after the letter** only when something needs Denis's action (a placeholder
+2. **The letter.** It never contains answers to the client's questions.
+3. **Answers to the questions**, as a separate block under its own heading, only when
+   the post asks questions (Upwork screening questions or a "please answer" list in the
+   post). See section 5.
+4. **Notes after the letter** only when something needs Denis's action (a placeholder
    link, a claim to confirm, a price to check, an INVENTED process example, a client who
    must approve sharing their work).
 
@@ -75,14 +78,18 @@ If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the
   what it means to you: "with the detail you've put into the project's specs I can see
   how connected you are with the brand, which for me means an impactful project I'd
   love to commit to!"
-- When the post has screening questions, hand off to them: "Here are my replies to
-  your screening questions :)"
 
-### 5. Screening questions
-Answer the post's questions briefly in the same chat voice, after the cases. Point to a
-link already in the letter when that answers it ("For your Figma question, the House
-of Edward file above is the one to open first."). If the client asks for numbered
-answers, number them.
+### 5. Questions go in a separate block
+Keep every answer out of the letter. The letter reads the same whether the post has
+questions or not. Write the answers in their own block after the letter, ready to paste
+into Upwork's question fields:
+- Head the block "Answers to the questions" and repeat each question in bold above
+  its answer, in the post's order.
+- Answer briefly in the same chat voice, one to three sentences each.
+- Point to a link in the letter when that answers it ("The House of Edward file in my
+  letter is the one to open first.").
+- When the post asks for the price or timeline as a question, answer it here too, in
+  the 💰 format from section 8, and leave it out of the letter.
 
 ### 6. Approach, matched to the project type
 
@@ -178,7 +185,7 @@ it short, friendly and specific.
 ## Length
 
 - Most letters: 250–350 words.
-- Many mandatory screening questions: up to 450 words.
+- The answers block does not count toward the letter length.
 - A short casual post: opener, two cases, personal line, approach with one proof link, price if asked,
   call invite.
 
