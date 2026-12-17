@@ -1,6 +1,6 @@
 ---
 name: "v3"
-description: "Experimental short Upwork cover letter built on v2: the same warm voice, portfolio cases, approach and price, cut to the minimum. Screening answers say only what was asked. Use only when Denis asks for v3, the short version or the experiment."
+description: "Experimental short Upwork cover letter built on v2: the same warm voice, portfolio cases, approach and price, cut to the minimum. Screening answers say only what was asked. Use for any Upwork job post, bid or application when asked for v3 or a short cover letter."
 ---
 
 # Cover letter V3 (short experiment)
@@ -8,7 +8,7 @@ description: "Experimental short Upwork cover letter built on v2: the same warm 
 V3 tests one idea: shorter, more concise letters convert better. It keeps the structure
 and voice of v2 and cuts everything the client didn't ask for. When in doubt, leave it out.
 
-Needs the Notion connector to read the Portfolio and Case studies databases.
+Works offline: the portfolio and case studies ship with this skill in `references/`. No Notion connector is needed.
 
 ## The rule: less is more
 
@@ -200,14 +200,17 @@ One line for the call, then the close:
 
 # Portfolio matching
 
-Read past work from Notion:
-- Portfolio database: https://app.notion.com/p/2bdbd8b60a6381a68822f4adeed37b4f
-- Case studies database: https://app.notion.com/p/bbcbd8b60a6383469bee01bfee967f79
+Read past work from the files bundled with this skill:
+- `references/portfolio.md`: all projects, one section each (same data as `references/portfolio.json`).
+- `references/case-studies.md`: longer overviews for the projects that have a case study.
+
+Both are a snapshot of the Notion Portfolio and Case studies databases taken on 24 Nov 2026.
+If a project is mentioned that isn't in the files, ask for its links and a line about it.
 
 Filter on Engagement, Redesign, Deliverables, Pages designed, Stack, Features,
-Industry, Proof level, Story and Case study. Ignore "Tags (old)" and "design (old)".
-Use Story as the starting point for the case text. If Story is empty, write one from the
-case study or page and offer to save it back.
+Industry, Proof level, Story and Case study. Use Story as the starting point for the case
+text, then the Bid line, the Design and Dev notes and the case study overview. If a
+project has no Story, write one from what's there and say so in the notes.
 
 ## Selection pass (silent)
 
