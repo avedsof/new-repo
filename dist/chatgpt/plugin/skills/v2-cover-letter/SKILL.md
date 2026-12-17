@@ -16,10 +16,8 @@ Works offline: the portfolio and case studies ship with this skill in `reference
 1. **Briefing for Denis** (not part of the letter): who the client is, what they
    essentially want, what the project is about, what to pay special attention to and
    which card to play.
-2. **The letter.** It never contains answers to the client's questions.
-3. **Answers to the questions**, as a separate block under its own heading, only when
-   the post asks questions (Upwork screening questions or a "please answer" list in the
-   post). See section 5.
+2. **The letter.** It never asks the client anything.
+3. **Questions for the client**, as a separate block after the letter (see section 11).
 4. **Notes after the letter** only when something needs Denis's action (a placeholder
    link, a claim to confirm, a price to check, an INVENTED process example, a client who
    must approve sharing their work).
@@ -78,18 +76,14 @@ If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the
   what it means to you: "with the detail you've put into the project's specs I can see
   how connected you are with the brand, which for me means an impactful project I'd
   love to commit to!"
+- When the post has screening questions, hand off to them: "Here are my replies to
+  your screening questions :)"
 
-### 5. Questions go in a separate block
-Keep every answer out of the letter. The letter reads the same whether the post has
-questions or not. Write the answers in their own block after the letter, ready to paste
-into Upwork's question fields:
-- Head the block "Answers to the questions" and repeat each question in bold above
-  its answer, in the post's order.
-- Answer briefly in the same chat voice, one to three sentences each.
-- Point to a link in the letter when that answers it ("The House of Edward file in my
-  letter is the one to open first.").
-- When the post asks for the price or timeline as a question, answer it here too, in
-  the 💰 format from section 8, and leave it out of the letter.
+### 5. Screening questions
+Answer the post's questions briefly in the same chat voice, after the cases. Point to a
+link already in the letter when that answers it ("For your Figma question, the House
+of Edward file above is the one to open first."). If the client asks for numbered
+answers, number them.
 
 ### 6. Approach, matched to the project type
 
@@ -182,10 +176,22 @@ it short, friendly and specific.
 "Thanks for reading and hope to talk more soon!
 [Name]"
 
+### 11. Questions for the client (separate block)
+Keep our questions to the client out of the letter. Write them in their own block after
+the letter, headed "Questions for the client", so Denis can send them as a follow-up
+message or bring them to the call.
+- 2 or 3 questions, numbered.
+- Each one moves the project forward: the business goal behind the project, who the
+  customers are, what works or fails today, a decision that changes the scope or price.
+- Tie each question to something specific in the post or on their site.
+- Never ask what the post already answers. No logistics questions (budget, timeline,
+  availability) unless the post leaves out something the estimate depends on.
+- Same chat voice as the letter, one sentence each.
+
 ## Length
 
 - Most letters: 250–350 words.
-- The answers block does not count toward the letter length.
+- Many mandatory screening questions: up to 450 words.
 - A short casual post: opener, two cases, personal line, approach with one proof link, price if asked,
   call invite.
 
@@ -227,7 +233,7 @@ it short, friendly and specific.
   "before a single pixel moves". Every one of them announces that a machine wrote the
   sentence. Say the thing itself instead: "I work out who the page is for, then I
   design it".
-- Logistics questions and questions the post already answers.
+- Any question to the client inside the letter. They go in the separate block (section 11).
 - Bold headers inside the letter.
 - Volunteering experience gaps.
 - Imaginary portfolio cases without asking first (process examples follow the INVENTED
