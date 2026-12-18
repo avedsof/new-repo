@@ -147,6 +147,8 @@ Never treat the price as an isolated number at the end of the letter.
 - Connect the estimate to the proposed approach and name the 2–3 variables that matter
   most for this project. Don't turn the letter into a quotation document unless the
   client asks for one.
+- Pick variables that change how much work the project really takes. Never a count of
+  pages, photos, products or gallery items.
 - Design and development variables: readiness of branding assets, photography and
   content; building on an existing template versus a custom theme; the number of unique
   page templates; the complexity of custom functionality and integrations; how much

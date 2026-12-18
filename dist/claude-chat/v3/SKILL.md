@@ -138,10 +138,20 @@ If no proof example fits, leave it out. Don't invent one in v3.
 ### 6. Price (only when the client asks)
 - Write the range with "to" and no commas or dashes in the numbers: "~$800 to $1100".
   Never "$1,100", never "$800–1,100".
-- Follow it with what it depends on, naming one or two real variables, and end with an
-  invitation to find out together:
-  "💰 ~$800 to $1100 but it depends on quite a few things like the page builder that's
-  already in use and how flexible the existing setup is. So let's find out :)"
+- Follow it with what it depends on, naming one or two real scope drivers, and end with
+  an invitation to find out together and lock it in:
+  "💰 ~$600 but it depends on quite a few things like whether branding is in place and
+  whether you need help with the copy for all the pages or you provide it. So let's find
+  out and lock this in :)"
+- Pick drivers that change how much work the project really takes. Never a count of
+  pages, photos, products or gallery items.
+  - **Design:** whether branding (logo, colours, type) is in place; who writes the copy;
+    whether real photography exists or we need to source it; one design direction or
+    several concepts to explore; a template we adapt or a custom design.
+  - **Development:** the platform and the state of the existing setup; third-party
+    integrations (CRM, booking, payments) and how good their APIs are; custom
+    functionality or ready plugins; data migration and keeping old URLs; multilingual
+    content; how much the client needs to edit without a developer.
 - Use Denis's number when he gives one. Flag a range you proposed yourself in the notes.
 - A timeline, when asked, is one line too: "About 3 weeks once I have the content."
 
