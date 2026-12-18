@@ -67,8 +67,8 @@ V3:
 If the post asks you to start with a word ("Oak", "Skopje"), put it alone on the first line.
 
 ### 2. Opener (greeting plus one hand-off paragraph)
-- Greeting with the client's name when the post gives one, otherwise the company:
-  "Maggie, hi!" / "Hi [Company] team!"
+- Start the letter with a ✋ greeting, using the client's name when the post gives one,
+  otherwise the company: "✋ Maggie, hi!" / "✋ Hi [Company] team!" / "✋ Hi there!"
 - Then one hand-off paragraph that invites them to look at the cases and answers, names
   the niche of the cases and asks for the next step:
   "Please take a look at my past projects and replies to your questions :) Let me show
