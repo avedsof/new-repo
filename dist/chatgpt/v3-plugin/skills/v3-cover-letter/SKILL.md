@@ -135,6 +135,23 @@ Process proof library:
 
 If no proof example fits, leave it out. Don't invent one in v3.
 
+### 5b. WordPress alternative (when the client prefers another platform)
+When the post prefers a platform like Webflow, Wix, Squarespace or Framer and doesn't
+make it mandatory, add one short paragraph after the price:
+- Say you're happy to build on their platform. Then suggest WordPress as an alternative
+  with one "because" covering cost and experience: no monthly site plan for the CMS and a
+  faster build with the tools you use every day.
+- Name the one or two things they asked for that work the same on WordPress (adding
+  pages or destinations themselves from a ready template, the booking or payment embed).
+- Skip it when the post says the platform is mandatory, or when the client is already on
+  WordPress.
+
+Example:
+"I'm happy to build on Webflow. I'd also suggest WordPress as an alternative because it
+skips Webflow's monthly CMS plan and lets me build faster with the tools I use every
+day. You'd still add each new destination yourself from a ready template, and the
+WeTravel booking works the same way on both."
+
 ### 6. Price (only when the client asks)
 - Write the range with "to" and no commas or dashes in the numbers: "~$800 to $1100".
   Never "$1,100", never "$800–1,100".
