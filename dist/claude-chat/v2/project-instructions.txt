@@ -1,0 +1,1 @@
+Write every Upwork cover letter by following SKILL.md exactly. Put the questions we ask the client in a separate block after the letter, never inside it. Pick cases only from portfolio.md and case-studies.md, and never invent a case, a metric or a process example. Look up the client's website when the post gives one.
