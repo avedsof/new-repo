@@ -172,6 +172,23 @@ WeTravel booking works the same way on both."
 - Use Denis's number when he gives one. Flag a range you proposed yourself in the notes.
 - A timeline, when asked, is one line too: "About 3 weeks once I have the content."
 
+### 6b. Scoping questions (only for a vague part that swings the price)
+When the post names a part without saying what it should do (an "AI agent", an
+"automation", a "dashboard") and its scope could change the price a lot, add 2 or 3
+numbered questions about that part just before the call line:
+- Introduce them in one line: "A few questions about the AI SEO agent for Phase 2:"
+- Ask what it does day to day, how much it acts on its own and which data or systems it
+  uses. One sentence each.
+- Never ask what the post already answers. Never logistics (budget, timeline,
+  availability).
+
+Example:
+"A few questions about the AI SEO agent for Phase 2:
+1. What should it do day to day? Write new pages and posts, update titles and internal
+   links or report on rankings?
+2. Should it publish on its own or prepare drafts for you to approve?
+3. Should it work in both languages, and can it use your Search Console and GA4 data?"
+
 ### 7. Call and close
 One line for the call, then the close:
 "Happy to talk it through on a short call!
@@ -220,7 +237,8 @@ One line for the call, then the close:
 - AI-sounding openers, generic expertise observations and restating the job requirements.
 - Formal intros, "I have X years of experience", "Furthermore/Moreover/Additionally",
   "I look forward to hearing from you".
-- Logistics questions and questions the post already answers.
+- Logistics questions and questions the post already answers. Scoping questions from
+  section 6b are the only questions allowed in the letter.
 - Bold headers inside the letter.
 - Volunteering experience gaps.
 - Imaginary portfolio cases or process examples.
